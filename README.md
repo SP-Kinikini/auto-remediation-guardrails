@@ -2,7 +2,7 @@
 
 [![Preventive & Corrective Guardrails CI](https://github.com/SP-Kinikini/auto-remediation-guardrails/actions/workflows/guardrails-ci.yml/badge.svg)](https://github.com/SP-Kinikini/auto-remediation-guardrails/actions/workflows/guardrails-ci.yml)
 
-**Dual-layer Compliance-as-Code framework combining Shift-Left Infrastructure-as-Code static analysis (`Checkov`) with Event-Driven Auto-Remediation (`Python` / `boto3`) to prevent and self-heal SOC 2 and PCI DSS 4.0 drift.**
+**Dual-layer Compliance-as-Code framework combining Shift-Left Infrastructure-as-Code static analysis (`Checkov`) with Event-Driven Auto-Remediation (`Python` / `boto3`) to prevent and self-heal SOC 2 and PCI DSS v4.0.1 drift.**
 
 ---
 
