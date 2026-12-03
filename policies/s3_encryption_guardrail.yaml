@@ -1,0 +1,14 @@
+metadata:
+  name: "Enforce S3 Server-Side Encryption (SOC 2 CC6.7 / PCI DSS 4.0 Req 3.5)"
+  id: "CKV2_CUSTOM_GRC_1"
+  category: "ENCRYPTION"
+
+definition:
+  cond_type: "attribute"
+  resource_types:
+    - "aws_s3_bucket_server_side_encryption_configuration"
+  attribute: "rule.apply_server_side_encryption_by_default.sse_algorithm"
+  operator: "within"
+  value:
+    - "AES256"
+    - "aws:kms"
